@@ -1,0 +1,9 @@
+{
+  "name": "ultra-human-voicebot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scaffold for Ultra-Realistic AI Voicebot",
+  "scripts": {
+    "start:backend": "node backend/server.js"
+  }
+}
